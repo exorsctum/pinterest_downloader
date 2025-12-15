@@ -1,0 +1,3 @@
+pinterest-dl>=0.8.0
+rich>=13.0.0
+typer>=0.9.0
